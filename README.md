@@ -8,6 +8,7 @@ Aplikasi resep masakan Nusantara berbasis **Flutter**. Dibuat untuk mata kuliah 
 - **Dosen:** Khadijah Fahmi Hayati Holle, M. Kom
 
 Repositori: https://github.com/code-khair/NusaResep
+
 Presentasi UTS: https://youtu.be/o2i1r_5fSYQ?si=93iq8JEUoPjGVUAG 
 
 ## Tentang Aplikasi
